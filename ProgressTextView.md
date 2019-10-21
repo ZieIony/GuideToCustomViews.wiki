@@ -1,5 +1,7 @@
 The first task is to create a simple progress bar with text. I would like it to display text in one color when the text is on the 'done' part of the progress bar and in another color when the text is on the 'remaining' part.
 
+<img src="https://github.com/ZieIony/GuideToCustomViews/blob/master/progresstextview/result.png"/>
+
 My initial idea was to extend TextView and draw it twice internally. More or less like this:
 
 ```Java
@@ -264,4 +266,6 @@ override fun onDraw(canvas: Canvas) {
 }
 ```
 
-The drawing code is pretty simple. The text layout has all sizes measured and can draw itself nicely on the canvas.
+The drawing code is pretty simple. The text layout has all sizes measured and can draw itself nicely on the canvas. And the result once again.
+
+<img src="https://github.com/ZieIony/GuideToCustomViews/blob/master/progresstextview/result.png"/>
