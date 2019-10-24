@@ -19,6 +19,8 @@ Measure specifiers are the most important thing, but there are others. When meas
 
 At the end of `onMeasure()` you have to call `setMeasuredDimension()` to set the values. This is only a suggestion for the view's parent, because, for example, there can be not enough space to lay the view out with the measured sizes. There are two sets of methods to get sizes - `getMeasured[Width|Height]()` (gets measured values) and `get[Width|Height]()` (gets sizes after `layout()`.
 
+The most interesting question now is how to measure. There's no good answer because each view has its own specific content you have to measure. For example, if you display a bitmap image, measuring is very easy because you can just use the image's width and height. If you display a vector image, it's completely up to you, how you'd like to measure in that situation because vectors don't have an intrinsic size.
+
 Here's a template you can use for your `onMeasure()`:
 
 ```Java
