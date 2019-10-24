@@ -188,6 +188,8 @@ override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
 }
 ```
 
+You can read more about measuring [here](https://github.com/ZieIony/GuideToCustomViews/wiki/Measuring).
+
 I'm using `MeasureSpec` helpers to get modes and sizes. I'm interested in handling padding, so I'm grabbing that as well.
 
 ```Kotlin
