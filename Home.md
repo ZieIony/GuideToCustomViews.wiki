@@ -7,6 +7,7 @@ I've been designing, writing and publishing Android custom views for the past 5 
 1. [Prefix everything](https://github.com/ZieIony/GuideToCustomViews/wiki/Prefix-everything)
 1. [Constructors](https://github.com/ZieIony/GuideToCustomViews/wiki/Constructors)
 1. [Measuring](https://github.com/ZieIony/GuideToCustomViews/wiki/Measuring)
+1. [Custom states](https://github.com/ZieIony/GuideToCustomViews/wiki/Custom-states)
 
 ### Case studies
 
