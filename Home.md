@@ -5,7 +5,6 @@ Topics:
 1. [Basics](https://github.com/ZieIony/GuideToCustomViews/wiki/Basics)
 1. [What to extend](https://github.com/ZieIony/GuideToCustomViews/wiki/What-to-extend)
 1. [Prefix everything](https://github.com/ZieIony/GuideToCustomViews/wiki/Prefix-everything)
-1. [Library dependencies](https://github.com/ZieIony/GuideToCustomViews/wiki/Library-dependencies)
 1. [Constructors](https://github.com/ZieIony/GuideToCustomViews/wiki/Constructors)
 1. [Measuring](https://github.com/ZieIony/GuideToCustomViews/wiki/Measuring)
 
