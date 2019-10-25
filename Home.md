@@ -6,4 +6,5 @@ Case studies:
 
 Topics:
 
+1. [Constructors](https://github.com/ZieIony/GuideToCustomViews/wiki/Constructors)
 1. [Measuring](https://github.com/ZieIony/GuideToCustomViews/wiki/Measuring)
