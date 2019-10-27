@@ -12,8 +12,8 @@ This is the basic XML constructor. Without it, the layout inflater will crash. T
 
 `View(Context context, AttributeSet attrs, int defStyleAttr, int defStyleRes)`
 
-The two other constructors are meant to be called by superclasses to provide default style via theme attribute and direct default style resource. The 1defStyleAttr1 parameter is the reference to a style attribute defined in the theme. The 1defStyleRes1 parameter is the reference to the default style defined in styles.xml.
-Don't worry, if this explanation is unsatisfying to you. I will go deeper into details in the section about attributes styles. Now let's take a look at our first custom view code.
+The two other constructors are meant to be called by superclasses to provide default style via theme attribute and direct default style resource. The `defStyleAttr` parameter is the reference to a style attribute defined in the theme. The `defStyleRes` parameter is the reference to the default style defined in styles.xml.
+Don't worry, if this explanation is unsatisfying to you. I will go deeper into details in [the section about attributes and styles](https://github.com/ZieIony/GuideToCustomViews/wiki/Custom-attributes). Now let's take a look at our first custom view code.
 
 ```Java
 public class Button extends android.widget.Button{
