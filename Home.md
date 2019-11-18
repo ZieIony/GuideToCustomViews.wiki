@@ -15,6 +15,7 @@ I'll try to add an article or two per week. If there's something missing and you
 1. [Constructors](https://github.com/ZieIony/GuideToCustomViews/wiki/Constructors)
 1. [Measuring](https://github.com/ZieIony/GuideToCustomViews/wiki/Measuring)
 1. [Custom states](https://github.com/ZieIony/GuideToCustomViews/wiki/Custom-states)
+1. [State saving](https://github.com/ZieIony/GuideToCustomViews/wiki/State-saving)
 
 ##### Attributes and styles
 
