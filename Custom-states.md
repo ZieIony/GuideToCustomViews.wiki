@@ -1,4 +1,6 @@
-Sometimes it's useful to have additional state attributes supported by a view. The best example is an invalid state attribute. It could be used to signalize a wrong pin in `EditText`, unchecked privacy policy checkbox, etc. Here's an example of a state - three state attributes grouped in an array:
+Sometimes it's useful to have additional state attributes supported by a view. The best example is an invalid state attribute. It could be used to signalize a wrong pin in `EditText`, unchecked privacy policy checkbox, etc.
+
+Here's an example of a state - two state attributes grouped in an array:
 
 ```Java
 int[] state = new int[] {
@@ -7,7 +9,7 @@ int[] state = new int[] {
 };
 ```
 
-If a state uses only one attribute, it still needs to be in an array.
+If a state uses only one attribute, it still has to be in an array.
 
 State attributes can express three situations. Positive attributes mean that the state attribute is there (active). Negative (with the minus sign) attributes mean that the state attribute is absent (inactive). Neutral attributes (not specified) mean that the state doesn't care about that attribute.
 
