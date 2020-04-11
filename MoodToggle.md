@@ -51,7 +51,7 @@ init {
     moods.add(Mood("neutral", resources.getDrawable(R.drawable.ic_sentiment_neutral_black_24dp)))
     moods.add(Mood("dissatisfied", resources.getDrawable(R.drawable.ic_sentiment_dissatisfied_black_24dp)))
     currentMood = moods[0]
-    contentDescription = currentMood.name
+    contentDescription = "mood ${currentMood.name}"
     isClickable = true
 }
 
