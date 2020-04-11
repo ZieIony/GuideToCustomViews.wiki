@@ -27,6 +27,7 @@ I'll try to add an article or two per week. If there's something missing and you
 ##### Accessibility
 
 1. [Basic accessibility](https://github.com/ZieIony/GuideToCustomViews/wiki/Basic-accessibility)
+1. [Content description and events](https://github.com/ZieIony/GuideToCustomViews/wiki/Content-description-and-events)
 
 ### Case studies
 
