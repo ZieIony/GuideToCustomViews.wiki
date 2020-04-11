@@ -33,24 +33,9 @@ class MoodToggle @JvmOverloads constructor(
 }
 ```
 
-This is the entire view class (and the Mood class). It just loads three images and changes them on click. I would like this class to provide voice feedback that it can be clicked and in what state it is. Making the node clickable causes Talkback to say "[content description], double tap to activate". To enable special accessibility features I should override two methods:
+This is the entire view class (and the Mood class). It just loads three images and changes them on click. I would like this class to provide voice feedback that it can be clicked and in what state it is. Making the node clickable causes Talkback to say "[content description], double tap to activate". It already correctly initializes the accessibility node and handles accessibility clicks by delegating to `performClick()`. Read more about events [here](https://github.com/ZieIony/GuideToCustomViews/wiki/Content-description-and-events).
 
-```Kotlin
-@Override
-public void onInitializeAccessibilityEvent(AccessibilityEvent event) {
-    super.onInitializeAccessibilityEvent(event);
-    // set new state here
-}
-
-@Override
-public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo info) {
-    super.onInitializeAccessibilityNodeInfo(info);
-    info.setClickable(true);
-    // set initial state here
-}
-```
-
-In this case, I didn't have to do that, because calling `isClickable = true` already initializes the node correctly. The `View` class handles most of the things without any additional code including focus changes, selection changes, tooltips, text, description, and many others. There's one value that I needed to provide to `AccessibilityNodeInfo` - class name:
+There's one value that I needed to provide to `AccessibilityNodeInfo` - class name:
 
 ```Kotlin
 override fun getAccessibilityClassName() = MoodToggle::class.java.simpleName
@@ -79,4 +64,4 @@ override fun performClick(): Boolean {
 }
 ```
 
-Calling `setContentDescription(description)` automatically refreshes the view and causes Talkback to read the new description. Calling `super.performClick()` additionally plays a click sound and sends an accessibility event telling the accessibility tool that the view was clicked.
+Calling `setContentDescription(description)` automatically refreshes the view and causes Talkback to read the new description. Calling `super.performClick()` additionally plays the click sound and sends an accessibility event telling the accessibility tool that the view was clicked.
