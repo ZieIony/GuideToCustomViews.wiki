@@ -39,7 +39,7 @@ A progress bar that also has a text. The text should be drawn in one color on th
 
 See: [guide](https://github.com/ZieIony/GuideToCustomViews/wiki/ProgressTextView), [code](https://github.com/ZieIony/GuideToCustomViews/tree/master/progresstextview).
 
-##### GraphView
+##### ChartView
 
 <img src="https://github.com/ZieIony/GuideToCustomViews/blob/master/images/chartview.png" width="25%" height="25%"/>
 
