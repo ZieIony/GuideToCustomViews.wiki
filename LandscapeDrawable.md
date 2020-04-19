@@ -253,3 +253,7 @@ override fun draw(canvas: Canvas) {
 ```
 
 The wind is changed every frame by a tiny bit. Then the drawing is performed and if the drawable is visible, it asks its owner to refresh.
+
+The final result:
+
+<img src="https://github.com/ZieIony/GuideToCustomViews/blob/master/images/landscapedrawable.png"/>
