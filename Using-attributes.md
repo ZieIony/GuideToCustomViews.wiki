@@ -36,6 +36,6 @@ This view is enclosed in `layout` tag - it's a data binding declaration. This ta
  - This view also uses `layout_width` and `layout_height`, but this time with values of type `dimension`. The `dp` means that the value is expressed in device independent pixels. Some of the attributes have more than one type.
  - `guide_htmlText="Select Dates"` - this is a library attribute and is used without any namespace prefix. It's a data binding attribute handled by a binding adapter.
  - `android:textColor="?android:attr/textColorPrimary"` - this attribute has a theme reference value. The question mark starts a theme reference. The `android:` part is a namespace and is empty for custom attributes. The `attr/textColorPrimary` part declares an attribute present in the current theme to take a value from.
- - `android:textAppearance="@style/TextAppearance.Body1" - a framework's attribute of `reference` type. Is used to change text style of text views. Here it references a `style` resource of name `TextAppearance.Body1`.
+ - `android:textAppearance="@style/TextAppearance.Body1"` - a framework's attribute of `reference` type. Is used to change text style of text views. Here it references a `style` resource of name `TextAppearance.Body1`.
 
 Resources are a very broad topic. Even a very simple application usually needs at least a theme, a couple of drawables (icons) and uses styles and colors declared somewhere. Read more about resources on [developer.android.com](https://developer.android.com/guide/topics/resources/providing-resources).
