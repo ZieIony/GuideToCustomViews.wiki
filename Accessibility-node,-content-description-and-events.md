@@ -1,8 +1,6 @@
-Each view that is important for the user should have a content description, that can be used by accessibility tools, like TalkBack. Setting a content description is really easy - there's an XML attribute and a method for that. Every view that has a content description by default can be accessed using touch exploration. What's more important, basic views with text content already provide pretty good content descriptions, so there's no need to spend too much time on that. Some containers also provide a description of their content - for example, RecyclerView tells the user, how many items it presents.
+##### Accessibility node
 
-##### Content description
-
-Calling `setContentDescription(description)` on a view will cause it to refresh. TalkBack will read the new content description automatically. An example with code can be found [here](https://github.com/ZieIony/GuideToCustomViews/wiki/MoodToggle).
+Views in Android have additional AccessibilityNodeInfo objects attached to them. These nodes contain additional view accessibility information that views expose to the accessibility framework. Accessibility nodes provide content descriptions with states and handle touch exploration and events.
 
 Some of the accessibility states are supported by default and already have special content descriptions. For example, if a view is checkable, then TalkBack says "[not] checked [content description], double tap to toggle". What's interesting, `Checkable` is an interface a view must explicitly implement to be checkable, while AccessibilityNodeInfo can be checkable by default, without any extra steps. To make a node checkable you need to overwrite two methods:
 
@@ -21,7 +19,13 @@ public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo info) {
 }
 ```
 
-Some of accessibility node's features are already handled by the View class. For example, to make a node clickable it's sufficient to call `view.setClickable(true)`. There's no need to overwrite these methods.
+Some of accessibility nodes' features are already handled by the View class. For example, to make a node clickable it's sufficient to call `view.setClickable(true)`. There's no need to overwrite these methods.
+
+##### Content description
+
+Each view that is important for the user should have a content description, that can be used by accessibility tools, like TalkBack. Setting a content description is really easy - there's an XML attribute and a method for that. Every view that has a content description by default can be accessed using touch exploration. What's more important, basic views with text content already provide pretty good content descriptions, so there's no need to spend too much time on that. Some containers also provide a description of their content - for example, RecyclerView tells the user, how many items it presents.
+
+Calling `setContentDescription(description)` on a view will cause it to refresh. TalkBack will read the new content description automatically. An example with code can be found [here](https://github.com/ZieIony/GuideToCustomViews/wiki/MoodToggle).
 
 ##### Events
 
